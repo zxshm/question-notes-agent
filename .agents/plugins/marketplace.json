@@ -1,0 +1,20 @@
+{
+  "name": "question-notes-community",
+  "interface": {
+    "displayName": "Question Notes"
+  },
+  "plugins": [
+    {
+      "name": "question-notes",
+      "source": {
+        "source": "local",
+        "path": "./"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Education"
+    }
+  ]
+}
