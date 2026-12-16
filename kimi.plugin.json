@@ -1,0 +1,10 @@
+{
+  "name": "question-notes",
+  "version": "0.5.0",
+  "description": "记录学习疑问，整理课程笔记、考点和自测题。",
+  "skills": "./skills/",
+  "hooks": [
+    {"event": "UserPromptSubmit", "command": "python -I -X utf8 ./scripts/host_hook.py kimi", "timeout": 10},
+    {"event": "Stop", "command": "python -I -X utf8 ./scripts/host_hook.py kimi", "timeout": 10}
+  ]
+}

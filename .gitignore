@@ -1,0 +1,20 @@
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# 本地运行状态
+.codex-state/
+.question-notes-index/
+tmp-test-*
+
+# 自动生成的学习草稿和私人笔记
+疑问知识点草稿.md
+知识点整理.md
+电磁场易混知识点整理.md
+
+# 课程原件、归档数据库和个人课程配置
+课程资料/
+.question-notes.json

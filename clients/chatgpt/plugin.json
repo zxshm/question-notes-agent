@@ -1,0 +1,6 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "question-notes",
+  "version": "0.5.0",
+  "description": "从对话和课程材料中归并学习疑问，生成复习笔记、学习进度和自测题。"
+}

@@ -1,0 +1,8 @@
+{
+  "name": "question-notes",
+  "version": "0.5.0",
+  "description": "按课程自动记录学习疑问，按需整理笔记、讲解课件、归纳考点并生成自测题。",
+  "author": { "name": "Local developer" },
+  "repository": "https://github.com/zxshm/question-notes-agent",
+  "license": "MIT"
+}

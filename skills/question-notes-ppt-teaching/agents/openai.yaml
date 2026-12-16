@@ -1,0 +1,4 @@
+interface:
+  display_name: "按 PPT 讲解"
+  short_description: "按课件原页讲解，简答追问，按需推导、绘制实图和联动习题。"
+  default_prompt: "用 $question-notes-ppt-teaching 根据当前课件讲清我问的内容，先给结论，按需配图和推导。"

@@ -1,0 +1,4 @@
+interface:
+  display_name: "资料索引"
+  short_description: "为课程 PDF 和文本资料建立本地索引，便于快速检索。"
+  default_prompt: "为当前目录的 PDF 资料建立索引，之后优先从索引检索"

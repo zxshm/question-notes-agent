@@ -1,0 +1,42 @@
+{
+  "name": "question-notes",
+  "version": "0.5.0",
+  "description": "自动捕获对话中的学习疑问草稿，并在需要时整理成长期知识点笔记、思维导图、自测题、试题与课本目录重点分析、考试导向讲解框架或本地资料索引。",
+  "author": {
+    "name": "Local developer"
+  },
+  "homepage": "https://github.com/zxshm/question-notes-agent",
+  "repository": "https://github.com/zxshm/question-notes-agent",
+  "license": "MIT",
+  "keywords": [
+    "codex",
+    "plugin",
+    "notes",
+    "study",
+    "exam",
+    "textbook",
+    "index"
+  ],
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "Question Notes",
+    "shortDescription": "记录疑问草稿，整理笔记、导图、自测题、考点和索引。",
+    "longDescription": "Question Notes 使用 Codex hooks 在对话中捕获疑问型提示，保存为本地 Markdown 草稿；配套 skills 可在你要求时读取草稿、正式笔记、目录中的试题材料、课本 PDF 或 PPTX 课件，整理成长期知识点文档、Mermaid 思维导图、复习自测题，生成试题解析、知识点归类、课本目录映射和重点排序报告，也可以同时核对 PPT 和期末试题生成考试导向讲解框架并跟踪已讲进度，或为 PDF、PPTX、Markdown、TeX 和文本资料建立本地检索索引；扫描版 PDF 可启用 OCR 后写入索引。",
+    "developerName": "Local developer",
+    "category": "Productivity",
+    "capabilities": [
+      "Write"
+    ],
+    "defaultPrompt": [
+      "整理最近的疑问草稿",
+      "根据知识点生成思维导图",
+      "根据知识点出一套自测题",
+      "分析当前目录中的试题，生成试题解析和知识点重点排序",
+      "分析试题和课本 PDF，把考点对应到课本目录并标出重点",
+      "根据 PPT 和期末试题生成考试导向讲解框架，后续按框架讲并记录进度",
+      "继续按讲解框架讲下一个知识点，讲完后记录已讲",
+      "为当前目录的课本和 PPT 资料建立索引，之后优先从索引检索",
+      "给当前课本建立 OCR 索引，先处理前 20 页看看效果"
+    ]
+  }
+}

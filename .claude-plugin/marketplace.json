@@ -1,0 +1,12 @@
+{
+  "name": "question-notes-local",
+  "owner": { "name": "Local developer" },
+  "metadata": { "description": "Question Notes 学习插件的本地安装源。" },
+  "plugins": [
+    {
+      "name": "question-notes",
+      "source": "./",
+      "description": "按课程捕获学习疑问，整理为笔记并生成复习材料。"
+    }
+  ]
+}
